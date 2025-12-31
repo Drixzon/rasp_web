@@ -1,0 +1,17 @@
+<ion-card>
+  <ion-img *ngIf="property.imageDataUrl" [src]="property.imageDataUrl"></ion-img>
+
+  <ion-card-header>
+    <ion-card-title>{{ property.title }}</ion-card-title>
+    <ion-chip>{{ property.type }}</ion-chip>
+  </ion-card-header>
+
+  <ion-card-content>
+    <p>{{ property.description }}</p>
+    <h2>{{ property.price | priceClp }}</h2>
+
+    <ion-buttons>
+      <ion-button color="danger" (click)="delete.emit(property)">Eliminar</ion-button>
+    </ion-buttons>
+  </ion-card-content>
+</ion-card>

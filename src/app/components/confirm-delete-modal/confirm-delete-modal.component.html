@@ -1,0 +1,17 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Confirmar</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <p>¿Deseas eliminar la propiedad?(despues no podra Volver)</p>
+  <strong>{{ title }}</strong>
+
+  <div style="height: 16px"></div>
+
+  <ion-buttons>
+    <ion-button fill="outline" (click)="cancel()">Cancelar</ion-button>
+    <ion-button color="danger" (click)="confirm()">Eliminar</ion-button>
+  </ion-buttons>
+</ion-content>

@@ -1,0 +1,19 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Propiedades</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button (click)="goCreate()">Crear</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <p *ngIf="items.length === 0">No hay propiedades registradas.</p>
+
+  <app-property-card
+    *ngFor="let p of items"
+    [property]="p"
+    (delete)="confirmDelete($event)">
+  </app-property-card>
+</ion-content>
